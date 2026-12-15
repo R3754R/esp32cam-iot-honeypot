@@ -7,7 +7,7 @@ WebServer server(80);
 WiFiClient espClient;
 PubSubClient mqtt(espClient);
 
-// Halaman login palsu biar dikira web admin IP camera beneran
+// Halaman login palsu agar dikira web admin IP camera beneran
 const char* htmlLogin = R"rawliteral(
 <!DOCTYPE html>
 <html>
@@ -110,7 +110,7 @@ void setup() {
   server.onNotFound(handleNotFound);
 
   server.begin();
-  Serial.println("HTTP honeypot jalan di port 80.");
+  Serial.println("HTTP ahoneypot jalan di port 80.");
   konekMQTT();
 }
 
