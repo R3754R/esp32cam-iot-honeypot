@@ -2,3 +2,4 @@ firmware/config.h
 *.log
 __pycache__/
 .vscode/
+.github/
